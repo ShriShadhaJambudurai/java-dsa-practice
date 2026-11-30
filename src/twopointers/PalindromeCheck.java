@@ -11,6 +11,7 @@ public class PalindromeCheck {
 			char b = str.charAt(right);
 			if(a!=b) {
 				status=false;
+				break;
 			}
 			right--;
 			left++;
